@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b82vlspw3wsue"
+path="res://.godot/imported/crate-small.obj-a4b101050e3478e2e30e463a030ed6ee.mesh"
+
+[deps]
+
+files=["res://.godot/imported/crate-small.obj-a4b101050e3478e2e30e463a030ed6ee.mesh"]
+
+source_file="res://A. Assets/Kenney Blaster Kit/crate-small.obj"
+dest_files=["res://.godot/imported/crate-small.obj-a4b101050e3478e2e30e463a030ed6ee.mesh", "res://.godot/imported/crate-small.obj-a4b101050e3478e2e30e463a030ed6ee.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

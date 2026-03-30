@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cafrhqvw4lj08"]
+
+[ext_resource type="Texture2D" uid="uid://i7yf04vnr00" path="res://A. Assets/Kenney Prototype Textures/Dark/texture_09.png" id="1_a5oot"]
+
+[resource]
+albedo_texture = ExtResource("1_a5oot")
+uv1_triplanar = true
+uv1_world_triplanar = true

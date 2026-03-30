@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="SemiFire" format=3 uid="uid://c060ewggte0ae"]
+
+[ext_resource type="Script" uid="uid://bncsiohctwbho" path="res://3. Weapons/1. Weapon System/2. Module Resource Scripts/1. Fire Mode/semi_fire.gd" id="1_myp1o"]
+
+[resource]
+script = ExtResource("1_myp1o")
+metadata/_custom_type_script = "uid://bncsiohctwbho"

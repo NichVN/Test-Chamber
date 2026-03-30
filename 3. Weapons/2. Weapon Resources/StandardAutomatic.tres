@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="WeaponResource" format=3 uid="uid://bxdb22jnx47yl"]
+
+[ext_resource type="Resource" uid="uid://ckv6qa2oq6g7m" path="res://3. Weapons/1. Weapon System/3. Module Resources/1. Fire Mode/auto_fire.tres" id="1_7v53c"]
+[ext_resource type="Script" uid="uid://h40v48yuc2ob" path="res://3. Weapons/1. Weapon System/1. Core/weapon_resource.gd" id="1_dyjnj"]
+[ext_resource type="Resource" uid="uid://cfh06gssgl4bk" path="res://3. Weapons/1. Weapon System/3. Module Resources/2. Ammo Module/standard_magazine.tres" id="1_g6ixk"]
+[ext_resource type="Resource" uid="uid://dvqqnlr416moc" path="res://3. Weapons/1. Weapon System/3. Module Resources/3. Projectile Type/hitscan_type.tres" id="3_6t0bm"]
+[ext_resource type="PackedScene" uid="uid://dmdql33rsqrgm" path="res://3. Weapons/3. Weapon Scenes/Standard Automatic.tscn" id="4_6t0bm"]
+
+[resource]
+script = ExtResource("1_dyjnj")
+fire_mode = ExtResource("1_7v53c")
+ammo_module = ExtResource("1_g6ixk")
+projectile_type = ExtResource("3_6t0bm")
+fire_rate = 120.0
+weapon_scene = ExtResource("4_6t0bm")
+mesh_offset = Vector3(0.275, -0.183, -0.496)
+metadata/_custom_type_script = "uid://h40v48yuc2ob"

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://fwp1l0ue61t4"
+path="res://.godot/imported/scope-small.obj-8b31f0a2fa6432b4524122667c55b340.mesh"
+
+[deps]
+
+files=["res://.godot/imported/scope-small.obj-8b31f0a2fa6432b4524122667c55b340.mesh"]
+
+source_file="res://A. Assets/Kenney Blaster Kit/scope-small.obj"
+dest_files=["res://.godot/imported/scope-small.obj-8b31f0a2fa6432b4524122667c55b340.mesh", "res://.godot/imported/scope-small.obj-8b31f0a2fa6432b4524122667c55b340.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

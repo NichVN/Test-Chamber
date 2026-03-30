@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="BurstFire" format=3 uid="uid://doxgqhs2yi8ov"]
+
+[ext_resource type="Script" uid="uid://dbelmkvlkihbs" path="res://3. Weapons/1. Weapon System/2. Module Resource Scripts/1. Fire Mode/burst_fire.gd" id="1_u3gp8"]
+
+[resource]
+script = ExtResource("1_u3gp8")
+metadata/_custom_type_script = "uid://dbelmkvlkihbs"

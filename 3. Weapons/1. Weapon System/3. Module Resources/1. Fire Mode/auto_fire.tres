@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="AutoFire" format=3 uid="uid://ckv6qa2oq6g7m"]
+
+[ext_resource type="Script" uid="uid://d14unyru28qtf" path="res://3. Weapons/1. Weapon System/2. Module Resource Scripts/1. Fire Mode/auto_fire.gd" id="1_fueno"]
+
+[resource]
+script = ExtResource("1_fueno")
+metadata/_custom_type_script = "uid://d14unyru28qtf"

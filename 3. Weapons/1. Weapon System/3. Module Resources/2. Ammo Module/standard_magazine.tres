@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="StandardMagazine" format=3 uid="uid://cfh06gssgl4bk"]
+
+[ext_resource type="Script" uid="uid://dv157og7q1clm" path="res://3. Weapons/1. Weapon System/2. Module Resource Scripts/2. Ammo Mode/30_120 Magazine.gd" id="1_dpdiu"]
+
+[resource]
+script = ExtResource("1_dpdiu")
+metadata/_custom_type_script = "uid://dv157og7q1clm"

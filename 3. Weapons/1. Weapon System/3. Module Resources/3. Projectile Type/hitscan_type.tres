@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="HitscanBullet" format=3 uid="uid://dvqqnlr416moc"]
+
+[ext_resource type="Script" uid="uid://gryj4cbcpmoi" path="res://3. Weapons/1. Weapon System/2. Module Resource Scripts/3. Projectile Type/hitscan_type.gd" id="1_0yrbc"]
+
+[resource]
+script = ExtResource("1_0yrbc")
+metadata/_custom_type_script = "uid://gryj4cbcpmoi"

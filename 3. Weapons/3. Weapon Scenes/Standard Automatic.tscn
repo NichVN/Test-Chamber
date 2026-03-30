@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dmdql33rsqrgm"]
+
+[ext_resource type="ArrayMesh" uid="uid://8x7ryhmmk1a" path="res://A. Assets/Kenney Blaster Kit/blaster-a.obj" id="1_53m8p"]
+
+[node name="StandardAutomatic" type="Node3D" unique_id=1442244348]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=174776892]
+mesh = ExtResource("1_53m8p")

@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bwtl4v38m7tb"]
+
+[ext_resource type="Script" uid="uid://cx3ptps3d50gs" path="res://1. Player/player.gd" id="1_mhwqy"]
+[ext_resource type="Resource" uid="uid://bq1lg84s0huun" path="res://3. Weapons/2. Weapon Resources/Standard Automatic.tres" id="2_4nl7v"]
+[ext_resource type="Script" uid="uid://cq73c1yrq2gmb" path="res://1. Player/camera_controller.gd" id="2_30cqn"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_r1nd1"]
+
+[node name="Player" type="CharacterBody3D" unique_id=1455679441]
+script = ExtResource("1_mhwqy")
+weapon = ExtResource("2_4nl7v")
+
+[node name="Collision" type="CollisionShape3D" parent="." unique_id=566597503]
+shape = SubResource("CapsuleShape3D_r1nd1")
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=99364076]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot" unique_id=1036413399 node_paths=PackedStringArray("player")]
+script = ExtResource("2_30cqn")
+player = NodePath("../..")
+
+[node name="WeaponSocket" type="Node3D" parent="CameraPivot/Camera3D" unique_id=1393495165]
